@@ -7,8 +7,26 @@ Ha még nem vagy önkéntes, de szeretnél csatlakozni, akkor keress meg minket 
 * A visszajelzések egy Google Táblázatba érkeznek. Ebben jelöljük, hogy éppen melyik visszajelzéssel foglakozunk éppen.
 * Élő honlap adminisztrációs felülete: https://liturgia.tv/admin
 
+## Alapfogalmak
+
+Az oldalon és az útmutatóban a következő elnevezéseket használjuk:
+
+**Helyszín**: egy templom, kápolna, iskola stb., ahonnan közvetítések vannak. Mindig egy településhez tartozik, van neki rövid (listákban megjelenő) és teljes (az adatlapján látható) neve és esetleg honlapja. _pl. Mátyás-templom_
+
+**Település**: város, falu, stb., segít a helyszínek csoportosításában. _pl. Debrecen_
+
+**Szertartás**: szentmise, imaóra, más liturgia, amit közvetíteni lehet. _pl. Napközi imaóra_
+
+**Felekezet/rítus**: segít a szertartások csoportosításában. _pl. Római katolikus_
+
+**Esemény**: egy szertartás egy adott helyszínen. _pl. szentmise a Mátyás-templomban_
+
+**Esemény időpont**: az esemény adatlapján vannak listázva, egy esemény "programját" írják le: melyik napon milyen időpontban van közvetítés. _pl. szentmise a Mátyás-templomban vasárnap 10 órakor_
+
+**Közvetítés**: egy esemény időpont adott dátumon, ezek vannak felsorolva az oldalon. Ezeket nem kell kézzel szerkeszteni, automatikusan jönnek létre a megadott adatok alapján. _pl. szentmise a Mátyás-templomban március 14-én 10 órakor_
+
 ## Helyesbítés menete
-Minta példánkban az Országúti ferencesekhez érkezett a hír, hogy a szerdai misék mostantól hétkor vannak, kedden elmaradnak, és szombaton reggeli zsolozsma közvetítés is van. Ennél összetettebb esetek is lesznek, de kezdetnek pont elég ez a rendszer megismeréséhez.
+Mintapéldánkban az Országúti ferencesekhez érkezett a hír, hogy a szerdai misék mostantól hétkor vannak, kedden elmaradnak, és szombaton reggeli zsolozsma közvetítés is van. Ennél összetettebb esetek is lesznek, de kezdetnek pont elég ez a rendszer megismeréséhez.
 
 ### 1. Értesülünk a beküldött észrevételről.
 
@@ -18,6 +36,7 @@ Vagy megtehetjük, hogy időről időre ellenőrizzük a táblázatot, hogy érk
 ### 2. Adatok ellenőrzése
 * A táblázat **Foglalkozik vele** oszlopába írjuk be a nevünket, ha megkezdjük annak az ellenőrzését, így mások addig nem foglalkoznak azzal.
 * Nézzünk utána a templom facebook oldalán vagy saját honlapján, hogy az új adatok tényleg stimmelnek-e. Ha szükséges, írjunk nekik emailt vagy akár hívjuk fel a plébániát.
+* Ha átnéztük a helyszín adatait, ezt állítsuk is be a helyszín adatlapján az `Utoljára ellenőrizve` mezőben, így egy darabig nem kell újra keresni őket.
 
 ### 3. Helyes adatok felvitele a rendszerbe
 * Lépjünk be az adminisztrációs felületre: https://liturgia.tv/admin
