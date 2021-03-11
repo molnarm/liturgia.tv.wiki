@@ -1,9 +1,4 @@
-## Leírás
-- település, helyszín, szertartás, felekezet: ezek elég egyértelmű alapadatok
-- esemény: egy szertartás egy adott helyszínen, pl. Vesperás Bakonybélben. Nem tudtam jobb nevet kitalálni neki.
-- esemény időpont: egy esemény ismétlődési "programja", pl. Vesperás Bakonybélben kedden 17:00-kor
-- szertartás szövegek: egy adott szertartás szövegei adott napon.
-- közvetítés: egy esemény időpont egy adott dátumon, pl. Vesperás Bakonybélben március 9-én 17:00-kor. Ezek vannak felsorolva az oldalon.
+Lásd [az önkénteseknek szóló leírás](https://github.com/molnarm/liturgia.tv/wiki/%C3%9Atmutat%C3%B3-%C3%B6nk%C3%A9nteseknek#alapfogalmak)ban.
 
 
 ## Adatbázis
