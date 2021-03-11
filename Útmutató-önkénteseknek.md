@@ -95,6 +95,10 @@ A logika hasonló a videókéhoz, de kicsit bonyolultabb, mivel a szövegek/éne
 * Ha a szövegek minden nap más címen érhetők el, a **szertartás** adatlapjának alján lehet minden napra kitölteni. _Ilyenek a bencés imaórák._
 * Ha a helyszín saját éneklapokat/szövegeket biztosít az események közvetítéseihez, akkor az **esemény**nél vagy az **esemény időpont**nál kell beállítani attól függően, hogy minden alkalommal ugyanaz-e a cím.  _Ilyen most épp nincs az oldalon._
 
+### Különleges események
+
+TODO érvényesség, #16
+
 ## Mi van, ha valamit elrontottam?
 
 Ne ess pánikba! :-)
