@@ -16,12 +16,12 @@ Mivel Google Űrlapon keresztül érkeznek az észrevételek, ezért lehetőség
 Vagy megtehetjük, hogy időről időre ellenőrizzük a táblázatot, hogy érkezett-e új sor.
 
 ### 2. Adatok ellenőrzése
-* A táblázat [] oszlopába írjuk be a nevünket, ha megkezdjük annak az ellenőrzését, így mások addig nem foglalkoznak azzal.
+* A táblázat **Foglalkozik vele** oszlopába írjuk be a nevünket, ha megkezdjük annak az ellenőrzését, így mások addig nem foglalkoznak azzal.
 * Nézzünk utána a templom facebook oldalán vagy saját honlapján, hogy az új adatok tényleg stimmelnek-e. Ha szükséges, írjunk nekik emailt vagy akár hívjuk fel a plébániát.
 
 ### 3. Helyes adatok felvitele a rendszerbe
 * Lépjünk be az adminisztrációs felületre: https://liturgia.tv/admin
-* A **helyszínt** ellenőrizzük először. Ehhez a bal oldalon kattintsunk a `Helyszínek`-re. A megjelenő listából keressük a nekünk szükséges helyszínt, az `Országúti Ferencesek`-et. (Jobb oldalon segítségünkre lehet a szűrő.) Kattintsunk a helyszín nevére és kijön a helyszín adatlapja. Ezen megtaláljuk a honalpjuk címét is, ami az adatellenőrzésben segíthet.
+* A **helyszínt** ellenőrizzük először. Ehhez a bal oldalon kattintsunk a `Helyszínek`-re. A megjelenő listából keressük a nekünk szükséges helyszínt, az `Országúti Ferencesek`-et. (Jobb oldalon segítségünkre lehet a szűrő.) Kattintsunk a helyszín nevére és kijön a helyszín adatlapja. Ezen megtaláljuk a honlapjuk címét is, ami az adatellenőrzésben segíthet.
 * A helyszín adatlapjának alján az `Események` részben szerepel, hogy az adott templomban milyen típusú liturgiák és szertartások vannak. Jelen esetben látjuk, hogy vannak szentmisék, amiket változtatni fogunk majd. De még nincsen reggeli zsolozsma.
 * Egy üres sorban az eseményeknél hozzuk létre a reggeli zsolozsmát. 
   * Neve legyen "Reggeli dicséret" (ez fog megjelenni a látogatóknál)
@@ -31,19 +31,54 @@ Vagy megtehetjük, hogy időről időre ellenőrizzük a táblázatot, hogy érk
 * `MENTÉS `jobb alul és ezzel a résszel elkészültünk.
 > Tipp: Ha valamiben bizonytalanok vagyunk, akkor hagyjuk azt üresen. A legtöbb esetben elég ennyi.
 * Az **`Események`** között van a további állítani való. Kattintsunk is bal oldalt az `Események`-re.
-* A hosszú listából keressük ki először azt a sort, ahol második oszlopban a helyszínünk neve (Budapest, Országúti Ferencesek) szerepel, a harmadik oszlopban pedig az Egyházmegyés laudes, amit állítani akarunk. Kattintsunk az első oszlopban látható számra (ez egy belső azonosító) és megjelenik a Budapesti Országúti Ferencesek helyszínnek az összes Egyházmegyés laudese. A fenti sok üres sorral ne is törődjünk. 
+* A hosszú listából keressük ki először azt a sort, ahol második oszlopban a helyszínünk neve (Budapest, Országúti Ferencesek) szerepel, a harmadik oszlopban pedig az Egyházmegyés laudes, amit állítani akarunk. Kattintsunk az első oszlopban látható számra (ez egy belső azonosító) és megjelenik a Budapesti Országúti Ferencesek helyszínnek az összes Egyházmegyés laudese. A fenti sok üres mezővel ne is törődjünk. 
 * Az `Esemény időpontok` rész a fontos számunkra, ami éppen csak üres sorokat tartalmaz. Itt töltjük ki az egyik új sort:
   * Hét napja: "szombat"
-  * Kezdés ideje: "6:30:00", legalábbis ha a helyszínről ezt tudtuk meg.
+  * Kezdés ideje: "6:30:00" (elég 6:30-ként beírni), legalábbis ha a helyszínről ezt tudtuk meg.
   * A többivel itt sem kell törődni.
 * Mehet a `Mentés `és ezzel is megvagyunk.
 * Még a **misék** adatait kell módosítanunk. Újra az `Események` listájára megyünk és kikeressük azt ahol a helyszín (második oszlop) a Budapest, Országúti Ferencesek és a szertartás (harmadik oszlop) a Szentmise. Megint a számra, az első oszlopra kattintunk, hogy előjöjjön a szentmisék listája. No, itt jó sok minden van már a listában. Tegyük rendbe.
-  * "A szerdai misék mostantól hétkor vannak" -> Az `Esemény időpontok` között keressük ki a szerdát és az este hatos misénél a kezdés idejét `18:00:00`-ról írjuk át `19:00:00`-ra. 
+  * "A szerdai misék mostantól hétkor vannak" -> Az `Esemény időpontok` között keressük ki a szerdát és az este hatos misénél a kezdés idejét `18:00:00`-ról írjuk át `19:00`-ra. 
  * "Kedden elmaradnak a misék" -> A keddi két misénél a táblázat jobb szélső oszlopában (`Törli?`) a jelölő négyzetet pipáljuk ki, ezzel törlésre előkészítve.
   * Alul `Mentés` és készen is vagyunk.
 
 ### 4. Az elvégzett munka öröme
 Térjünk vissza a Google Táblázatunkhoz és jelöljük meg az oszlopban, hogy ez a visszajelzés is fel van már dolgozva. Köszönjük a munkádat.
 
-
 Elsőre talán hosszúnak és bonyolultnak tűnhet a hadművelet, de ripsz-ropsz bele fogsz jönni. Hajrá!
+
+## Azok a bizonyos összetettebb esetek
+
+### Hol állítsam be a videót?
+
+A példában is láttuk, hogy egy csomó helyen lehet "közvetítés URL"-t meg YouTube csatornát megadni. A következők szerint érdemes kitölteni az adatlapokat:
+* Ha YouTube-os a közvetítés, akkor mindig elég a csatorna azonosítóját megadni, a "közvetítés URL"-t hagyd üresen.
+> **Csatorna azonosító???** \
+> Nyisd meg a helyszín YouTube csatornájának oldalát, és nézd meg a böngésző címsorát.\
+> Másold ki a `https://www.youtube.com/channel` utáni, UC-vel kezdődő karaktereket, az a csatorna azonosítója.\
+> _Például a bakonybéli Szent Mauríciusz Monostor csatornája: `https://www.youtube.com/channel/UCLi9OBmrFhlKJOn0ktt4o3A`_\
+> _Az azonosító tehát `UCLi9OBmrFhlKJOn0ktt4o3A`._
+
+* Ha a helyszínről minden közvetítés ugyanazon a csatornán/oldalon történik, akkor a **helyszín** adatlapján állítsd be.
+  _Ez a legtöbb helyszínnél elég._
+* Ha van olyan esemény a helyszínen, amit egy másik csatornán/oldalon közvetítenek, de minden időpontban ugyanazon, akkor az **esemény**nél állítsd be. 
+  _Ilyen például Pannonhalmán az esti ima, amit nem a Főapátság, hanem a Gimnázium csatornáján közvetítenek, de nálunk egy helyszínnek számít._
+* Ha van olyan esemény a helyszínen, amit bizonyos időpontokban másik csatornán/oldalon közvetítenek, mint a szokásos, akkor az **esemény időpont**nál kell beállítani.
+  _Ilyen most épp nincs az oldalon._
+
+### Hol állítsam be a szöveget?
+
+A logika hasonló a videókéhoz, de kicsit bonyolultabb, mivel a szövegek/énekek akár minden helyszínen és időpontban mások.
+* Ha a szertartás szövege állandó, akkor a **szertartás**nál add meg. Ennek két módja van: vagy bemásolhatod közvetlenül az adatlapra (_így van beállítva például a szentmisék és a nagyheti szertartások szövege_), vagy megadhatsz honlapcímet is (_ilyen például a déli "járványügyi" imádság_).
+* Ha nem állandó a szöveg, de mindig ugyanott elérhető, szintén a **szertartás**nál állítsd be a címét. _Ilyen most talán nincs, mondjuk egy napi elmélkedés lehetne ilyen._
+> Ennek egy speciális esete, amikor majdnem ugyanazon a címen érhető el minden napra a szöveg, de a dátumot is meg kell adni benne, ehhez kérj segítséget. 
+> _Így vannak beállítva az egyházmegyés zsolozsma szövegei._
+* Ha a szövegek minden nap más címen érhetők el, a **szertartás** adatlapjának alján lehet minden napra kitölteni. _Ilyenek a bencés imaórák._
+* Ha a helyszín saját éneklapokat/szövegeket biztosít az események közvetítéseihez, akkor az **esemény**nél vagy az **esemény időpont**nál kell beállítani attól függően, hogy minden alkalommal ugyanaz-e a cím.  _Ilyen most épp nincs az oldalon._
+
+## Mi van, ha valamit elrontottam?
+
+Ne ess pánikba! :-)
+
+Ha valamit rosszul állítottál be, egyszerűen menj vissza és javítsd ki.
+Törölni semmit nincs jogosultságod, így nagy bajt nem tudsz okozni, de ha mégis sikerülne, minden nap készül automatikus mentés az adatbázisról, amiből vissza tudjuk állítani a korábbi állapotot.
