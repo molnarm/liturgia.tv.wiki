@@ -3,4 +3,4 @@ Lásd [az önkénteseknek szóló leírás](https://github.com/molnarm/liturgia.
 
 ## Adatbázis
 
-![Adatbázisséma](https://raw.githubusercontent.com/molnarm/liturgia.tv/master/docs/db.png "Adatbázisséma")
+![Adatbázisséma](https://user-images.githubusercontent.com/517812/111877713-d0767c80-89a4-11eb-86e6-8e72adaf58eb.png)
