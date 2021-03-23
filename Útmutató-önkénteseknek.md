@@ -1,5 +1,22 @@
 Köszönjük, hogy te is segíted a szolgálatunkat azzal is, hogy pontosítod újra és újra az oldalon található közvetítések adatait. Ez a leírás ebben szeretne segíteni.
 
+## Tartalom
+- [Önkéntesség kulcs linkjei](#-nk-ntess-g-kulcs-linkjei)
+- [Alapfogalmak](#alapfogalmak)
+- [Helyesbítés menete](#helyesb-t-s-menete)
+  * [1. Értesülünk a beküldött észrevételről.](#1--rtes-l-nk-a-bek-ld-tt--szrev-telr-l)
+  * [2. Adatok ellenőrzése](#2-adatok-ellen-rz-se)
+  * [3. Helyes adatok felvitele a rendszerbe](#3-helyes-adatok-felvitele-a-rendszerbe)
+  * [4. Az elvégzett munka öröme](#4-az-elv-gzett-munka--r-me)
+- [Azok a bizonyos összetettebb esetek](#azok-a-bizonyos--sszetettebb-esetek)
+  * [Hol állítsam be a videót?](#hol--ll-tsam-be-a-vide-t-)
+  * [Hol állítsam be a szöveget?](#hol--ll-tsam-be-a-sz-veget-)
+  * [Különleges események](#k-l-nleges-esem-nyek)
+    + [Érvényesség](#-rv-nyess-g)
+    + [Rendkívüli események](#rendk-v-li-esem-nyek)
+    + [Példák](#p-ld-k)
+- [Mi van, ha valamit elrontottam?](#mi-van--ha-valamit-elrontottam-)
+
 ## Önkéntesség kulcs linkjei
 Ha még nem vagy önkéntes, de szeretnél csatlakozni, akkor keress meg minket valamelyik fórumon. Jóváhagyott jelentkezésedkor fokozatosan megadjuk a hozzáférést az alábbi elengedhetetlen forrásokhoz:
 * Az email lista, ahol egymással kommunikálunk: [? liturgia-tv@googlegroups.com ?]
@@ -24,7 +41,7 @@ Az oldalon és az útmutatóban a következő elnevezéseket használjuk:
 **Közvetítés**: egy esemény adott dátumon, ezek vannak felsorolva az oldalon. Ezeket nem kell kézzel szerkeszteni, automatikusan jönnek létre a megadott adatok alapján. _pl. szentmise a Mátyás-templomban március 14-én 10 órakor_
 
 ## Helyesbítés menete
-Mintapéldánkban a Pasaréti ferencesektől érkezett a hír, hogy a misék mostantól szerdán hétkor vannak, kedden elmaradnak, és szombaton reggeli zsolozsma közvetítés is van. Ennél összetettebb esetek is lesznek, de kezdetnek pont elég ez a rendszer megismeréséhez.
+Mintapéldánkban a pasaréti ferencesektől érkezett a hír, hogy a misék mostantól szerdán hétkor vannak, kedden elmaradnak, és szombaton reggeli zsolozsma közvetítés is van. Ennél összetettebb esetek is lesznek, de kezdetnek pont elég ez a rendszer megismeréséhez.
 
 ### 1. Értesülünk a beküldött észrevételről.
 
@@ -38,11 +55,12 @@ Vagy megtehetjük, hogy időről időre ellenőrizzük a táblázatot, hogy érk
 
 ### 3. Helyes adatok felvitele a rendszerbe
 * Lépjünk be az adminisztrációs felületre: https://liturgia.tv/admin
-* A **helyszínt** ellenőrizzük először. Ehhez a bal oldalon kattintsunk a `Helyszínek`-re. A megjelenő listából keressük a nekünk szükséges helyszínt, az `Pasarét`-et. (Jobb oldalon segítségünkre lehet a szűrő.) Kattintsunk a helyszín nevére és kijön a helyszín adatlapja. Ezen megtaláljuk a honlapjuk címét is, ami az adatellenőrzésben segíthet.
-Tipp: ha az egyszerűbb, a közvetítéslistában is megkereshetjük a helyszínt, majd a neve melletti ceruza ikonra kattintva megnyithatjuk a szerkesztési felületet.
-<kbd>![Helyszín adatlapja](https://user-images.githubusercontent.com/517812/112037562-22083e00-8b42-11eb-83b4-b5e69c1561e5.png)</kbd>
+* A **helyszínt** ellenőrizzük először. Ehhez a bal oldalon kattintsunk a `Helyszínek`-re. A megjelenő listából keressük a nekünk szükséges helyszínt, a `Pasarét`-et. (Jobb oldalon segítségünkre lehet a szűrő.) Kattintsunk a helyszín nevére és kijön a helyszín adatlapja. Ezen megtaláljuk a honlapjuk címét is, ami az adatellenőrzésben segíthet.
+  > Tipp: ha az egyszerűbb, a közvetítéslistában is megkereshetjük a helyszínt, majd a neve melletti ceruza ikonra kattintva megnyithatjuk a szerkesztési felületet.
+
+  <kbd>![Helyszín adatlapja](https://user-images.githubusercontent.com/517812/112037562-22083e00-8b42-11eb-83b4-b5e69c1561e5.png)</kbd>
 * A helyszín adatlapjának alján az `Események` részben szerepel, hogy az adott templomban mikor milyen típusú szertartások vannak. 
-<kbd>![Események](https://user-images.githubusercontent.com/517812/112037837-71e70500-8b42-11eb-84c3-f1883e2c8f44.png)</kbd>
+  <kbd>![Események](https://user-images.githubusercontent.com/517812/112037837-71e70500-8b42-11eb-84c3-f1883e2c8f44.png)</kbd>
 * Egy üres sorban az eseményeknél hozzuk létre a reggeli zsolozsmát. 
   * Időpontnak válasszuk ki a megadott szombat reggeli időpontot, pl. 6:30.
   * Szertartás: "Egyházmegyés laudes" (ferencesek ezt imádkozzák, nem a bencés változatot)
@@ -55,7 +73,8 @@ Tipp: ha az egyszerűbb, a közvetítéslistában is megkereshetjük a helyszín
   * "A szerdai misék mostantól hétkor vannak" -> Keressük ki a szerdát és az este hatos misénél a kezdés idejét `18:00:00`-ról írjuk át `19:00`-ra. 
   * "Kedden elmaradnak a misék" -> A keddi két misénél a táblázat jobb szélső oszlopában (`Törli?`) a jelölő négyzetet pipáljuk ki, ezzel törlésre előkészítve.
   * Alul `Mentés` és készen is vagyunk.
-> Tipp: Az események részletes adatlapját meg lehet nyitni innen a táblázatból vagy a menüből, ott több adat is megadható (lásd lejjebb az összetettebb esetek leírásánál.)
+> Tipp: Az események részletes adatlapját meg lehet nyitni innen a táblázatból vagy az adminisztrációs menüből, ott több adat is megadható (lásd lejjebb az összetettebb esetek leírásánál.)\
+> <kbd>![Esemény részletei](https://user-images.githubusercontent.com/517812/112109046-57984000-8bb1-11eb-9a16-452f1146e6ae.png)</kbd>
 
 ### 4. Az elvégzett munka öröme
 Térjünk vissza a Google Táblázatunkhoz és jelöljük meg az oszlopban, hogy ez a visszajelzés is fel van már dolgozva. Köszönjük a munkádat.
@@ -91,7 +110,22 @@ A logika hasonló a videókéhoz, de kicsit bonyolultabb, mivel a szövegek/éne
 
 ### Különleges események
 
-TODO érvényesség, #16
+Előfordulhat, hogy egy szertartást csak egy bizonyos időszakban közvetítenek, vagy maga az esemény is csak időszakos. Ennek speciális esete, amikor egy egyszeri, különleges eseményről van szó. Ezeket is be lehet vinni a felületen, a következő módon.
+
+#### Érvényesség
+
+Az események **Érvényesség kezdete** és **Érvényesség vége** mezője segítségével lehet a közvetítés megjelenését egy adott időszakra korlátozni, ezen kívül az esemény mintha nem is létezne. Lehet csak az egyiket is megadni, ha pl. tudjuk, hogy milyen jövőbeli időpontban lesznek meg egy helyszínen a közvetítés technikai feltételei, vagy mikor térnek vissza a személyes szertartásokhoz.
+
+#### Rendkívüli események
+
+Azok az események, amiknél a **Rendkívüli esemény** mező be van jelölve, felülírják a helyszín aznapi programját, csak ezek jelennek meg (egyébként az időszakos események "hozzáadódnak" a többihez). Ha bizonyos események elmaradnak, mások nem, akkor sajnos mindent fel kell venni rendkívüliként, ami marad.
+
+#### Példák
+
+- **roráték** (hajnali szentmisék): ez egy tipikus időszakos esemény, hacsak nincs az adott helyszínen egyébként is hétköznap hajnalban szentmise, fel kell venni egy új eseményt, érvényességi időszaknak pedig beállítani Adventet.
+- **nagycsütörtök**: egyszeri esemény, így az érvényesség kezdete és vége ugyanaz a nap lesz. Ha a többi aznapi szertartás nem változik, ennyi elég is.
+- **nagypéntek**: ez egy tipikus rendkívüli esemény - az érvényessége szintén egyetlen nap, és minden más el is marad, így ezt is be kell jelölni.
+- **húsvéti vigília**: jellemzően plusz esemény, így elég az egynapos érvényességet beállítani.
 
 ## Mi van, ha valamit elrontottam?
 
@@ -99,3 +133,5 @@ Ne ess pánikba! :-)
 
 Ha valamit rosszul állítottál be, egyszerűen menj vissza és javítsd ki.
 Törölni semmit nincs jogosultságod, így nagy bajt nem tudsz okozni, de ha mégis sikerülne, minden nap készül automatikus mentés az adatbázisról, amiből vissza tudjuk állítani a korábbi állapotot.
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Tartalomjegyzék generátor</a></i></small>
